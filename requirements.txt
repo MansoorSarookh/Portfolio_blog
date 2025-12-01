@@ -1,0 +1,31 @@
+# Streamlit and Core
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.2
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.18.0
+altair>=5.0.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Machine Learning & Data Science
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Markdown & Content Processing
+markdown>=3.5.0
+python-frontmatter>=0.5.0
+pyyaml>=6.0
+
+# Optional: For enhanced features (commented out - uncomment as needed)
+# requests>=2.31.0          # For API calls
+# python-dotenv>=1.0.0      # For environment variables
+# sqlalchemy>=2.0.0         # For database operations
+# pymongo>=4.5.0            # For MongoDB support
+# transformers>=4.35.0      # For NLP (Hugging Face)
+# torch>=2.1.0              # For deep learning (large, optional)
+# pyarrow>=14.0.0           # For efficient data storage

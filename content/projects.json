@@ -1,0 +1,47 @@
+[
+  {
+    "id": "proj-1",
+    "title": "Career Counselling AI App",
+    "description": "A Gen-AI powered web application that provides personalized career recommendations for students based on their skills, interests, and academic background. Uses Streamlit for the UI, integrates with Hugging Face models for NLP, and provides tailored career path suggestions with actionable insights.",
+    "tech": ["Python", "Streamlit", "Hugging Face", "scikit-learn", "NLP"],
+    "github": "https://github.com/yourusername/career-counselling-app",
+    "live_demo": "https://career-counselling-app.streamlit.app",
+    "thumbnail": "static/images/proj_career.jpg"
+  },
+  {
+    "id": "proj-2",
+    "title": "Real-time Stock Market Dashboard",
+    "description": "An interactive financial dashboard built with Streamlit that fetches real-time stock market data, displays interactive charts, provides technical analysis, and allows users to compare multiple stocks. Features live price updates, historical trend analysis, and predictive models using machine learning.",
+    "tech": ["Python", "Streamlit", "Plotly", "Pandas", "yfinance", "scikit-learn"],
+    "github": "https://github.com/yourusername/stock-market-dashboard",
+    "live_demo": "https://stock-market-dashboard.streamlit.app",
+    "thumbnail": "static/images/proj_stocks.jpg"
+  },
+  {
+    "id": "proj-3",
+    "title": "Data Analysis & Visualization Pipeline",
+    "description": "A comprehensive data pipeline tool that automates data loading, cleaning, transformation, and visualization. Users can upload CSV files, perform exploratory data analysis, generate automated reports, and export visualizations. Built with Streamlit and optimized for handling large datasets efficiently.",
+    "tech": ["Python", "Streamlit", "Pandas", "Plotly", "Scikit-learn"],
+    "github": "https://github.com/yourusername/data-analysis-pipeline",
+    "live_demo": "https://data-analysis-pipeline.streamlit.app",
+    "thumbnail": "static/images/proj_data.jpg"
+  },
+  {
+    "id": "proj-4",
+    "title": "Python Web Scraper & Newsletter",
+    "description": "An automated web scraping tool that collects data from multiple sources, processes it, and sends curated newsletters to subscribers. Uses BeautifulSoup for scraping, stores data in SQLite, and integrates with email services for distribution. Deployed on a cloud server with scheduled tasks.",
+    "tech": ["Python", "BeautifulSoup", "SQLite", "FastAPI", "Celery"],
+    "github": "https://github.com/yourusername/python-web-scraper",
+    "live_demo": "",
+    "thumbnail": "static/images/proj_scraper.jpg"
+  },
+  {
+    "id": "proj-5",
+    "title": "Machine Learning Model Deployment Service",
+    "description": "A REST API service built with FastAPI that serves pre-trained machine learning models for inference. Supports multiple model types (classification, regression, NLP), includes request validation, rate limiting, and comprehensive API documentation. Deployed on Hugging Face Spaces with Docker.",
+    "tech": ["Python", "FastAPI", "scikit-learn", "TensorFlow", "Docker", "Hugging Face"],
+    "github": "https://github.com/yourusername/ml-deployment-service",
+    "live_demo": "https://huggingface.co/spaces/yourusername/ml-service",
+    "thumbnail": "static/images/proj_ml.jpg"
+  }
+]

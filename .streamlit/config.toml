@@ -1,0 +1,38 @@
+[theme]
+# Theme colors
+primaryColor = "#0066CC"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F5F5"
+textColor = "#1A1A1A"
+font = "sans serif"
+
+# Dark theme version
+# primaryColor = "#00D9FF"
+# backgroundColor = "#0F0F0F"
+# secondaryBackgroundColor = "#1A1A1A"
+# textColor = "#E0E0E0"
+
+[client]
+# Enable browser caching
+showErrorDetails = true
+toolbarMode = "viewer"
+
+[logger]
+level = "info"
+
+[server]
+# Run in headless mode (for cloud deployment)
+headless = true
+
+# Maximum upload size (in MB)
+maxUploadSize = 200
+
+# Enable CORS for specific domains (optional)
+# enableXsrfProtection = true
+
+[browser]
+# Gathers usage statistics (set to false if privacy-focused)
+gatherUsageStats = true
+
+[deprecation]
+showPyplotGlobalUse = false
